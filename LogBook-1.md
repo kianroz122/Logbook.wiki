@@ -26,12 +26,12 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 
 Explain the difference between client-side code and server-side code.
 
-[INSERT ANSWER HERE]
+client-side of a website is referred to as front-end and the web browser whereas the server-side is where the source code and the data is stored
 
 ## Question 4 (2 marks)
 What is the purpose of a database in a web application?
 
-[INSERT ANSWER HERE]
+Databases are structured to facilitate the storage, retrieval, modification, and deletion of data in conjunction with various data-processing operations.
 
 ## Question 5 (4 marks)
 Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET Core Razor pages and explain why Razor Pages is more appropriate for modern web application development compared to Web Forms (Include at least 2 references and write at least 200 words)
