@@ -30,4 +30,4 @@ Provide evidence for the following in the form of screenshots:
 -	Paging the student results
 -	Student statistics page
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT SCREENSHOTS HERE]
+(https://github.com/BNU-550/asp-razor-contoso-kianroz122) [INSERT SCREENSHOTS HERE]
