@@ -91,10 +91,12 @@ Research the following concepts and explain in your own words what they are and 
 
 (Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
 
-[INSERT ANSWER HERE]
+-Database first allows the user to reverse engineer a model from an existing database 
+-Model First allows you to generate a database from you model where you create the relationships entities and hierarchies directly on the design surface of the EDMX
+-Code First you focus on the domain of the application and start creating classes for your domain entity rather than designing the database first
 
 ## Question 7 (2 mark): 
 
 Which of the approaches in question 3 are we using in the ASP.NET Razor Pages tutorial (from Task 1)?
 
-[INSERT ANSWER HERE]
+we used server side
