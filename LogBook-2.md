@@ -16,8 +16,12 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
+
 (https://github.com/BNU-550/asp-razor-movies-kianroz122/tree/master)
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+(https://github.com/kianroz122/Logbook/blob/main/Images/RazorMoviesHome.png)
+(https://github.com/kianroz122/Logbook/blob/main/Images/RazorMoviesList.png)
+(https://github.com/kianroz122/Logbook/blob/main/Images/RazorMoviesModel.png)
+(https://github.com/kianroz122/Logbook/blob/main/Images/RazorMoviesScaffolding.png)
 
  
 ## Task 2 MVC Movies (8 Marks)
@@ -74,7 +78,11 @@ Use test data where the first five student names are people you know.
 Screenshot your code and working UI where appropriate
 
 [INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+(https://github.com/kianroz122/Logbook/blob/main/Images/MvcContosoHome.png)
+(https://github.com/kianroz122/Logbook/blob/main/Images/MvcContosoInitializeDb.png)
+(https://github.com/kianroz122/Logbook/blob/main/Images/MvcContosoScaffold.png)
+(https://github.com/kianroz122/Logbook/blob/main/Images/MvcContosoStudent1.png)
+(https://github.com/kianroz122/Logbook/blob/main/Images/MvcContosoStudentAdd.png)
 
 ## Question 5 (1 mark)
 
