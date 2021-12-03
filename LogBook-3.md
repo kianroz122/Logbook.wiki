@@ -13,7 +13,7 @@ You add scaffolding to your project when you want to quickly add code that inter
 Modify the Student Details page so that it shows the student details together with
 their enrolled course details on the one page/view
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [(https://github.com/kianroz122/Logbook/blob/main/Images/RazorContosoRelated.png)]
+[INSERT LINKT TO YOUR CODE REPOSITORY HERE] (https://github.com/kianroz122/Logbook/blob/main/Images/RazorContosoRelated.png)
 
 ## Task 3 (4 marks) Overposting
 
