@@ -59,7 +59,11 @@ Use test data where the first five student names are people you know.
 Screenshot your code and working UI where appropriate
 
 (https://github.com/BNU-550/asp-razor-contoso-kianroz122/tree/master)
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+(https://github.com/kianroz122/Logbook/blob/main/Images/RazorContosoDatabase.png)
+(https://github.com/kianroz122/Logbook/blob/main/Images/RazorContosoStudents2.png)
+(https://github.com/kianroz122/Logbook/blob/main/Images/RazorContosoStudents1.png)
+(https://github.com/kianroz122/Logbook/blob/main/Images/RazorContosoHome.png)
+(https://github.com/kianroz122/Logbook/blob/main/Images/RazorContosoScaffolding.png)
 
 ## Task 4 MVC Contoso (10 marks)
 
