@@ -3,7 +3,7 @@
  
 Research and explain what ASP.NET Scaffolding is and why it is useful
 
-[INSERT ANSWER HERE]
+You add scaffolding to your project when you want to quickly add code that interacts with data models. Using scaffolding can reduce the amount of time to develop standard data operations in your project.
 
 ## Task 2 (8 marks) – Showing Related Data
 
@@ -18,6 +18,8 @@ their enrolled course details on the one page/view
 ## Task 3 (4 marks) Overposting
 
 Explain what over posting is and how to protect against it.
+
+an attack on a website that involves some sort of model binding to a request, its used to set values on a server that a developer did not expect to be set. there are multiple ways to prevent it a recommended approach is using a base class, Where you have common properties like this, an obvious choice would be to make one of the models inherit from the other This approach keeps your models safe from mass assignment attacks by using different models for model binding and for View generation.
 
 ## Task 4 (20 marks) – Sort, Filter, Paging and Group
 
