@@ -26,7 +26,7 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 
 Explain the difference between client-side code and server-side code.
 
-client-side of a website is referred to as front-end and the web browser whereas the server-side is where the source code and the data is stored
+client side of a website referred as front-end and the web browser whereas the server-side is where the source code and the data is stored
 
 ## Question 4 (2 marks)
 What is the purpose of a database in a web application?
